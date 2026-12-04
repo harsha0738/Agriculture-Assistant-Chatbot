@@ -1,0 +1,46 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local database
+db.sqlite3
+db.sqlite3-journal
+
+# Environment variables
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Backup and temporary files
+*backup*
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+
+# Trained models
+*.h5
+*.keras
+*.hdf5
+*.pth
+*.pt
+*.onnx
+
+# Include Agriculture Chatbot CNN weights
+!model/model_weights.h5
+
+# User uploads
+media/
+
+# Local documentation
+SCREENS.docx
+Run.txt
